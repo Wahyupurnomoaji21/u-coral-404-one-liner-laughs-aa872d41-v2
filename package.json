@@ -1,0 +1,1 @@
+{"description":"make.fun One-Liner Laughs bounty entry (v2): one original one-line joke written to entry.txt","license":"MIT","name":"one-liner-laughs-v2","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"2.0.0"}
